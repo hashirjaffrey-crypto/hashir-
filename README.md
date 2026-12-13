@@ -1,8 +1,11 @@
 # Hi there, I'm Hashir Ali Syed 👋
 
+
 ### 📊 Data Scientist | 🎓 BS Data Science Student @ University of Poonch Rawalakot
 
+
 I'm a data science student who loves turning raw data into clear, useful answers — from spotting suspicious orders to predicting churn, house prices, and future sales. I learn by building real projects, end to end: data generation, cleaning, modelling, and honest evaluation.
+
 
 ---
 
@@ -28,6 +31,18 @@ All of my projects in one place — with methods, results, and the honest limits
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 
 **Focus areas:** Machine Learning · Classification · Regression · Time-Series Forecasting · Anomaly Detection · Data Cleaning & EDA · Dashboards
+
+---
+
+## 📣 SEO & Digital Marketing
+
+![SEO](https://img.shields.io/badge/SEO-4285F4?style=for-the-badge&logo=google&logoColor=white)
+![Digital Marketing](https://img.shields.io/badge/Digital_Marketing-FF6B35?style=for-the-badge&logo=megaphone&logoColor=white)
+![Keyword Research](https://img.shields.io/badge/Keyword_Research-0F9D58?style=for-the-badge&logo=search&logoColor=white)
+![Backlink Building](https://img.shields.io/badge/Backlink_Building-7B1FA2?style=for-the-badge&logo=link&logoColor=white)
+![Content Writing](https://img.shields.io/badge/Content_Writing-795548?style=for-the-badge&logo=pen&logoColor=white)
+
+I also work in SEO and digital marketing — keyword research, on-page & off-page SEO, backlink building, and article publishing. Client work: **SunSaviour** (solar inverters, batteries & panels, Pakistan) — **56+ live backlinks** placed across article directories and blogs.
 
 ---
 
