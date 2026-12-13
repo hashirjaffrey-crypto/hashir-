@@ -15,6 +15,10 @@ I'm a data science student who loves turning raw data into clear, useful answers
 
 All of my projects in one place — with methods, results, and the honest limits of each one.
 
+### 👉 [hashir-ali-syed-seo-portfolio](https://muse.ai/s/hashir-ali-syed-seo-portfolio-xkxv74xyku4bxu4/D1DdWf4WjY1KMEQovqUuWSn8hszmtlsPk7ACpZABTWU)
+
+My SEO & digital marketing work — services, client work, and live backlinks.
+
 ---
 
 ## 🛠️ Skills
@@ -44,6 +48,8 @@ All of my projects in one place — with methods, results, and the honest limits
 
 I also work in SEO and digital marketing — keyword research, on-page & off-page SEO, backlink building, and article publishing. Client work: **SunSaviour** (solar inverters, batteries & panels, Pakistan) — **56+ live backlinks** placed across article directories and blogs.
 
+### 👉 [My SEO Portfolio](https://muse.ai/s/hashir-ali-syed-seo-portfolio-xkxv74xyku4bxu4/D1DdWf4WjY1KMEQovqUuWSn8hszmtlsPk7ACpZABTWU)
+
 ---
 
 ## 🚀 Featured Projects
@@ -70,5 +76,6 @@ I also work in SEO and digital marketing — keyword research, on-page & off-pag
 
 - 📧 **Email:** hashirjaffrey@gmail.com
 - 🌐 **Portfolio:** [hashir-ali-syed-portfolio](https://muse.ai/s/hashir-ali-syed-portfolio-xjxp74xxxaxemrxph/246nePM4Lvuqa9nBztuH-q95NoA1-gwByDvyWf447ZM)
+- 📣 **SEO Portfolio:** [hashir-ali-syed-seo-portfolio](https://muse.ai/s/hashir-ali-syed-seo-portfolio-xkxv74xyku4bxu4/D1DdWf4WjY1KMEQovqUuWSn8hszmtlsPk7ACpZABTWU)
 
 *Open to learning opportunities, collaborations, and feedback on my projects.*
